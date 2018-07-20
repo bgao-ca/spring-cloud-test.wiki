@@ -46,7 +46,9 @@ java.lang.IllegalStateException: No instances available for client2
         at com.test.cloud.client1.Client1Application.greeting(Client1Application.java:48) ~[classes!/:1.0.1-SNAPSHOT]
 
 ```
-the message "No up servers available from load balancer" is from RibbonRule's choose, in my case since I integreated the Ribbon with Eureka, it should get the server list from eureka registration server, and my initial setting is as following:
+the message "No up servers available from load balancer" is from RibbonRule's choose, in my case since I integreated the Ribbon with Eureka, it should get the server list from eureka registration server but it got an empty server list, and the eureka server works fine and zuul also works fine.
+
+my configuration is:
 
 application.properties
 ```
