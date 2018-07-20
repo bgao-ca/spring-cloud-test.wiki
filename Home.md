@@ -1,2 +1,2 @@
 
-1. Ribbon in client1 cannot connect to client2
+1. [Ribbon client: "No instances available for xxx"]
