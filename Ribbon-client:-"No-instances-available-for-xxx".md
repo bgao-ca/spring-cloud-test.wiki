@@ -1,4 +1,4 @@
-Ribbon got the following out, when client1 try to call client2's /greeting
+Here is the log when "client1" call client2's /greeting
 
 ```
 2018-07-20 16:54:17.771 DEBUG [client1,bd71d796b7441b53,240da689decf7d58,true] 34420 --- [o-auto-1-exec-8] o.s.web.client.RestTemplate              : Created GET request for "http://client2/greeting"
