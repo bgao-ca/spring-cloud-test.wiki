@@ -161,14 +161,14 @@ class Client2ClientConfiguration {
 
 Solution:
 
-we need to include the following jar file in classpath, then it will automatically 
+we need to include the following jar file in classpath, then the auto configuration will automatically apply the RibbonEurekaAutoConfiguration which will apply the configuration EurekaRibbonClientConfiguration.
 ```
         <dependency>
             <groupId>com.netflix.ribbon</groupId>
             <artifactId>ribbon-eureka</artifactId>
         </dependency>
 ```
-it will trigger the RibbonEurekaAutoConfiguration which will enable the following configuration been activated.
+
 ```java
 @RibbonClients(
     defaultConfiguration = {EurekaRibbonClientConfiguration.class}
